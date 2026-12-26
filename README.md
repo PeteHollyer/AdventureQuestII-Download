@@ -1,7 +1,7 @@
 # Adventure Quest II: downloads
 
 A free party role-playing game, with a Creator for making your own towns, dungeons and quests.
-Version 0.9: please tell us what you find.
+Version 0.9.1: please tell us what you find.
 
 **[Get the latest version](https://github.com/PeteHollyer/AdventureQuestII-Download/releases/latest)**
 
